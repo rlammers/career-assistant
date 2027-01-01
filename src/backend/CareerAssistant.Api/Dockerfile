@@ -13,7 +13,7 @@ RUN dotnet publish src/backend/CareerAssistant.Api/CareerAssistant.Api.csproj \
     --output /app/publish \
     --no-restore
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0.13@sha256:d5633778c754e89a386882eddf8dbee6942447a8a4b8267c19cf1e1158d0b0ac AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0.1@sha256:7307feb1b08419ff3d001b9f0280fbc090f5ec31f8de3caddac5b460e9e284a9 AS runtime
 ARG SOURCE_REVISION
 ARG SOURCE_URL
 WORKDIR /app
